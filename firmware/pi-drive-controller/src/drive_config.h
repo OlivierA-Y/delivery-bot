@@ -21,8 +21,8 @@ struct WheelConfig {
 #if CONFIG_IDF_TARGET_ESP32
 // The DevKit bench uses 90 transitions per turn. Raw forward counts decrease on both wheels.
 inline constexpr WheelTune kDevKitWheelGains{0.00089f, 0.0055f};
-inline constexpr WheelConfig kLeftWheel{15, 23, 19, 21, 22, 90, -1, 0, kDevKitWheelGains};
-inline constexpr WheelConfig kRightWheel{16, 4, 17, 5, 18, 90, -1, 1, kDevKitWheelGains};
+inline constexpr WheelConfig kLeftWheel{15, 23, 19, 21, 22, 90, -1, 1, kDevKitWheelGains};
+inline constexpr WheelConfig kRightWheel{16, 4, 17, 5, 18, 90, -1, 0, kDevKitWheelGains};
 inline constexpr unsigned kPwmHz = 490;
 #elif CONFIG_IDF_TARGET_ESP32S3
 inline constexpr WheelConfig kLeftWheel{4, 6, 8, 10, 11, 0, 0, -1, {}};
